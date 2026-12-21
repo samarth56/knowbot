@@ -1,0 +1,12 @@
+[server]
+# Only this computer can open the app, since visitors would use your API key.
+# Remove this line when deploying.
+address = "localhost"
+maxUploadSize = 50
+fileWatcherType = "none"
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+primaryColor = "#0f766e"
