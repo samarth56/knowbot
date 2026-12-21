@@ -85,11 +85,3 @@ At 0.15 the other four unanswerable questions go to Gemini, which rejected all o
 
 This set is small and was also used to choose the threshold, so treat it as a sanity check, not a benchmark.
 
-## Limitations
-
-- Documents are kept in memory for the browser session and are gone after a page refresh.
-- The excerpts used for an answer are sent to the Gemini API.
-- Scanned PDFs need OCR first.
-- Only the four best chunks are used, so "summarize the whole document" is not supported.
-
-If you get a `MemoryError` or "paging file is too small" on Windows, close other programs. Setting `OPENBLAS_NUM_THREADS=1` before starting also lowers memory use.
